@@ -1,12 +1,12 @@
-To secure a date, venue and accommodation. These actions should be carried out around 6 months before the DSG. 
+This page explains how to secure the date, venue and accommodation. These actions should be carried out around 6 months before the DSG. 
 ===============================================================================================================
 
 Key Outputs: 
 ============
--Accommodation Reserved
-- Monday social booked 
--Rooms booked for DSG week and facilitator training day 
--Folders prepared for admin purposes. 
+* Accommodation Reserved
+* Monday social booked 
+* Rooms booked for DSG week and facilitator training day 
+* Folders prepared for admin purposes. 
 
 Setting the Date
 ================
