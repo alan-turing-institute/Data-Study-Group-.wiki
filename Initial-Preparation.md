@@ -1,4 +1,4 @@
-This page explains how to secure the date, venue and accommodation. These actions should be carried out around 6 months before the DSG. 
+This page explains how to secure the date, venue and accommodation ahead of the event. These actions should be carried out around 6 months before the DSG. 
 ===============================================================================================================
 
 Key Outputs: 
