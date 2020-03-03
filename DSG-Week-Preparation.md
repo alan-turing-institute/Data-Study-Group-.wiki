@@ -1,4 +1,4 @@
-This page explains what actions need to happen in the run up to the event 
+This page explains what actions need to take place in the run up to the event 
 =========================================================================
 
 Key Outputs 
