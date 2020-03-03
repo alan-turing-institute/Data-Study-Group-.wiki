@@ -26,12 +26,11 @@ Before anything is shared to Participants and COs ensure it is in Pdf format.
 
 •**IT Instructions**: Each group should have a handful of printed out IT instructions. These will also need to be updated for each event by check with REG for technical updates and updating the environment access numbers. 
 
-•**Monday presentation slides & schedule**: The Monday presentation should include health & safety, an Institute & DSG welcome, guidance on social media use and data security, the challenge presentation, how group assignment works and an ice breaker. Challenge presentations will most likely be finalised on the morning of the event so add in challenge slides as and when COs send them in. 
+•**Monday & Friday presentation slides & schedule**: The Monday presentation should include health & safety, an Institute & DSG welcome, guidance on social media use and data security, the challenge presentation, how group assignment works and an ice breaker. Challenge presentations will most likely be finalised on the morning of the event so add in challenge slides as and when COs send them in. 
 
-A member of the relevant part of the institute should present each section. Confirm that presenters are happy to do so at least 3 weeks ahead of time and send calendar invitations along with the presentation schedule.  
+A member of the relevant part of the institute should present each section. Confirm that presenters are happy to do so at least 3 weeks ahead of time and send calendar invitations along with the presentation schedule. 
 
-               
-**•**Friday presentation slides & schedule:****The Friday presentation should include the challenge presentations, thanks to facilitators & PIs and next steps. Update names and photos of facilitators and PIs and amend upcoming dates. 
+The Friday presentation should include the challenge presentations, thanks to facilitators & PIs and next steps. Update names and photos of facilitators and PIs and amend upcoming dates. 
 
 
 Ongoing Preparation
