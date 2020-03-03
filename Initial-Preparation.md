@@ -6,7 +6,7 @@ Key Outputs:
 * Accommodation Reserved
 * Monday social booked 
 * Rooms booked for DSG week and facilitator training day 
-* Folders prepared for admin purposes. 
+* Folders prepared for admin purposes 
 
 Setting the Date
 ================
