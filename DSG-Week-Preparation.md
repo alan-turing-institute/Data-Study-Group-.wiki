@@ -42,8 +42,8 @@ Ongoing Preparation
 
 •	Liaise with events team regularly in months running up to event, currently the Turing events team are responsible for catering, organising volunteer and the staff running order, sign in sheets, snacks, lanyards and name badges. The Social event and accommodation should be booked in collaboration but booked through events. Events team should schedule a briefing for volunteers the week before the event. 
 
-3 weeks before
-==============
+3 Weeks Before the Event
+========================
 •	Schedule a meeting with Events to discuss things like allergies of participants, the social and staffing to support the event. 
 •	Schedule a meeting with facilities to ..
 -Check that enough extension cables are available, 3 for each group. 
