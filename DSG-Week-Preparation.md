@@ -31,7 +31,7 @@ Before anything is shared to Participants and COs ensure it is in Pdf format.
 A member of the relevant part of the institute should present each section. Confirm that presenters are happy to do so at least 3 weeks ahead of time and send calendar invitations along with the presentation schedule.  
 
                
-•**Friday presentation slides & schedule:**The Friday presentation should include the challenge presentations, thanks to facilitators & PIs and next steps. Update names and photos of facilitators and PIs and amend upcoming dates. 
+**•**Friday presentation slides & schedule:****The Friday presentation should include the challenge presentations, thanks to facilitators & PIs and next steps. Update names and photos of facilitators and PIs and amend upcoming dates. 
 
 
 Ongoing Preparation
@@ -48,9 +48,13 @@ Ongoing Preparation
 •	Schedule a meeting with Events to discuss things like allergies of participants, the social and staffing to support the event. 
 •	Schedule a meeting with facilities to ..
 -Check that enough extension cables are available, 3 for each group. 
+
 -Check there will be enough white boards and white board pens, at least 2 boars a group. 
+
 -Order post stick notes and pens (to be used on the KanBan boards). 
+
 -Up the usual Milk, fruit and coffee orders for the DSG week.
+
  
 •	Within DSG team confirm members availability for the week & Identify metafacilitators: their role is to support the facilitators, attending the daily facilitator meetings and record any problematic behavior, intervening when/if necessary. 
 
@@ -74,10 +78,16 @@ Set up new slack channels with one for each challenge, copy he format used for p
 Items Needed 
 ============
 Print everything the week before in case of printer problems:
+
 •	A full event register including mobile numbers in case of a fire. 
+
 •	A full event register to take to the social including mobile numbers
+
 •	Enough agendas for 1 between 3. 
+
 •	At least 3 /4 IT instructions for each challenge room.
+
 •	Laminated signs with challenge name and title for each challenge room.  
+
 
 
