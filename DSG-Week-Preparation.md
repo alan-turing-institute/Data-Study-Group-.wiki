@@ -45,7 +45,9 @@ Ongoing Preparation
 3 Weeks Before the Event
 ========================
 •	Schedule a meeting with Events to discuss things like allergies of participants, the social and staffing to support the event. 
-•	Schedule a meeting with facilities to ..
+
+•	Schedule a meeting with facilities to ...
+
 -Check that enough extension cables are available, 3 for each group. 
 
 -Check there will be enough white boards and white board pens, at least 2 boars a group. 
