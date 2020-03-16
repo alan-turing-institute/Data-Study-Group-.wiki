@@ -5,15 +5,16 @@ This wiki provides instructions on how to organise a Data Study Group from start
 This Wiki is broken down in to the following sections:
 
 1. Initial Event Preparation
-2. Challenge Pipeline & Selection 
-3. Challenge Preparation
-4. PI Selection
-5. PI Preparation
+2. DSG Week Preparation
+3. DSG Week
+4. DSG Follow on
+5. IT
 6. Participants
 7. Facilitators 
-8. IT 
-9. DSG Week Preparation 
-10. DSG Week 
-11. DSG Follow on 
-12. Reports
+8. PI Selection
+9. PI Preparation 
+9. Challenge Pipeline & Selection 
+10. Challenge Preparation
+11. Reports 
+
  
