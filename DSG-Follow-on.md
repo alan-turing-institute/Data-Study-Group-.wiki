@@ -3,7 +3,9 @@
 Key Outputs
 ============
 •	All participant expenses logged and processed 
+
 •	Survey feedback collected 
+
 •	Survey feedback reported
 
 Please note all documents and emails referenced below can be found in the 'DSG follow on documents/ emails' folder on the main DSG repo
