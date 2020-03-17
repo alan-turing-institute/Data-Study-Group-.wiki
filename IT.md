@@ -1,4 +1,4 @@
-**This page explains how to ensure safe haven environments are prepared for each challenge data to be stored**
+**This page explains how to get environments created for the storage of challenge data**
 ==============================================================================================================
 Key Outputs 
 ==============
