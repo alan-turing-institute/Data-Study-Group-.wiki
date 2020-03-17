@@ -66,9 +66,9 @@ Create the DSG edition folder under ‘Events’, inside create folders for ‘A
 
 Read in full the Lessons learned document from the previous DSG edition so that issues can be kept in mind from the start. Create a new lessons learned document in the main folder for the approaching DSG and record any improvements or lessons that pop us as you go.
 
-Add a new timeline in Instagrant (Copy the time frames from previous timelines) Update the CO, PI & Organisers checklist with updates dates. Make sure all dates are consistent across the various documents. Send a version of the CO list to IT highlighting data transfer dates and let them know environments should kindly be prepared for the transfer deadline. Add key date in the diary as well as one week note ahead of approaching deadlines. 
+Add a new timeline in Instagrant [here] (https://app.instagantt.com/r#projects/5d00ef883fb73c2d57a41926/865412510970367) (Copy the time frames from previous timelines) Update the CO, PI & Organisers checklist with updated dates. Make sure all dates are consistent across the various documents. Send a version of the CO list to IT highlighting data transfer dates and let them know environments should kindly be prepared for the transfer deadline. Add key date in the diary as well as one week note ahead of approaching deadlines. 
 
-Create a preliminary Agenda and add this to the main folder. To be shared with anyone enquiring to the set up for DSG week. 
+Create a preliminary Agenda and add this to the main folder. To be shared with anyone inquiring to the set up for DSG week. 
 
 Under Attendees create participant reg, events list, IT list
 
