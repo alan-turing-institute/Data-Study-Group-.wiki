@@ -73,7 +73,7 @@ Check/ order ample snacks ensure there are enough snack boxes for one for each g
 
 Check that there are enough DSG T-shirts for organisers to wear for the duration of the event. 
 
-The Friday before DSG week send the Institute warning email throughout the institute. 
+The Friday before DSG week send the Institute warning email throughout the institute (events team to circulate).
 
 Set up new slack channels with one for each challenge, copy he format used for previous events in slack making sure that the facilitator channel is made private once all facilitators have been added. 
 
