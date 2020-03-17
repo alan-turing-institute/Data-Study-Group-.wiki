@@ -1,4 +1,4 @@
-*This page explains how to communicate event follow up information and to collect and report on any lessons learned*
+**This page explains how to communicate event follow up information and to collect and report on any lessons learned**
 ====================================================================================================================
 Key Outputs
 ============
