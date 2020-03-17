@@ -26,7 +26,7 @@ Only users with a safe haven account will be able to access the safe haven. To c
 
 Challenge owners can transfer their data to the environments either by uploading it using a secure Azure link or by physically bringing it to the Turing on a memory stick or hard drive. To upload via Azure link method, you’ll need to obtain the private IP address of the device that will be uploading the data and hand that to IT. When the CO is ready IT will email them the secure link. 
 
-If they are delivering the data in person, let IT know when it is expected so that time can be set aside to ingress. Keep the storage device safe and return as soon as possible. 
+If COs are delivering the data in person, let IT know when it is expected so that time can be set aside to ingress. Keep the storage device safe and return as soon as possible. 
 
 The Web App
 ============
