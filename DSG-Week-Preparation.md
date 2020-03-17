@@ -12,6 +12,8 @@ Key Outputs
 * Name badges prepared 
 * Safe Haven user accounts prepared 
 
+Please find all documents referenced below in the 'DSG Week Prep docuements' folder 
+
 Event Materials
 ===============
 In order of requirement the following material must be created for the event. These can be copied from the DSG before and amended/ updated as required. 
