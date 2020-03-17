@@ -22,6 +22,7 @@ A link to 2 follow-on surveys is circulated to participants in the follow up ema
 Using SmartSurvey clone and edit the surveys used at the previous DSG. (My surveys, create new, copy survey). Survey templates can be found in the folder referenced above.  In the main feedback survey, be sure to edit every date, challenge and reference to the transparency agreement. Please note that the link in the feedback survey must be changed to the link to the new follow on work survey, this will need to be completed before the link is updated. Once the feedback is updated publish it and update the link in the follow-on email to participants. 
 
 Example event feedback survey: https://www.smartsurvey.co.uk/s/1TM0Y/
+
 Example event follow on work survey: https://www.smartsurvey.co.uk/s/VW2BP/
 
 Transparency agreements are required for each survey, the date must be changed and attached the follow-on email as a PDF.
