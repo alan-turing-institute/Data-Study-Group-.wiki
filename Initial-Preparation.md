@@ -58,6 +58,7 @@ Plonk Islington (2 stops from Kings Cross station)
 
 Admin
 =====
+For templates of the documents referenced below please see the 'Initial prep documents' folder off the main DSG GitHUb 
 
 Note: Before anything is shared to Participants and COs ensure it is in Pdf format. 
 
