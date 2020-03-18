@@ -33,3 +33,25 @@ It is important to amend all dates, challenges, the transparency notice (to refl
 To publish the application form, select ‘security and publishing’ and select either public or restricted publication. Note that under grant settings the opening and closing dates are for arbitrary reference and do not dictate when the form will go live. 
 
 Reminder emails should be sent 1 week and 1 day before applications close to any incomplete submissions. Using ‘query and export’ select the grant in question, create a spreadsheet including stage name and lead applicant details. Then email anyone who’s status/stage name is ‘unsubmitted’.
+
+Participant Selection 
+=====================
+Academics in the DSG team and possibly internal volunteers will review applicants. As soon as applications close reviewers should be randomly assigned applications to score, each application should be scored by 2 reviewer.
+
+Scoring settings for reviewers in Flexi-grant will transfer over from the previous DSG if you have copied the form. 
+
+Scoring settings can be changed via ‘grant settings’ – ‘workflow settings’ ‘scoring’. 
+
+Reviewers need to be set up with reviewer accounts, any new reviewers will have have their account permissions changed to reviewer. The reviewers must be added to the pool by ‘grant settings’ – ‘work flow setting’ ‘scoring’ –‘reviewer/panel settings’ add each individually to pool. 
+
+To randomly assign applications to reviewers – ‘manage grants’ select relevant grant. Go down to the submission section, select all applications, click reviewer assignment tool, click auto assign at the bottom of the pop out window, enter 3 as number to assign (so that minimum number of reviews is two). Be sure to UNTICK POTENTIAL REVIEWERS. 
+
+Reviewers should then be able to enter their accounts and see their applications which are awaiting review. Be sure that all reviewers have the scoring guidelines.  
+
+When everyone has completed their reviews and ahead of the selection panel export the full list of applicants and scores. See ‘Reviewer Panel Guidelines’ for further explanation on how to prepare for the panel. You will need to arrange a meeting for 2 hours and all reviewers should attend.
+
+A list of successful applicants will be the outcome of this meeting. If time permits, select facilitators at this meeting too. At this point download and save a FULL spread sheet of all applicants and a FULL one for those accepted. This just makes things easier down the line if you need to quickly check institutions ect. 
+
+The target number of successful applicants will depend on the number of challenges and quality of applications, each challenge should have between 7-12 participants. 
+
+Any applicant from industry must be checked by a senior member of the team to identify any conflicts of interest with the challenges, for example a data scientist from Vodaphone or EE would not be suitable to work on a challenge provided by GSMA. If their company looks to be problematic, email  the CO of the challenge that it could be problematic for and see if they mind, due to GDPR only reveal the company the participant will be coming from, do not include job title. 
