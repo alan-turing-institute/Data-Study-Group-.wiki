@@ -36,7 +36,7 @@ Reminder emails should be sent 1 week and 1 day before applications close to any
 
 Participant Selection 
 =====================
-Academics in the DSG team and possibly internal volunteers will review applicants. As soon as applications close reviewers should be randomly assigned applications to score, each application should be scored by 2 reviewer.
+Academics in the DSG team and possibly internal volunteers will review applicants. As soon as applications close reviewers should be randomly assigned applications to score, each application should be scored by 2 reviewers.
 
 Scoring settings for reviewers in Flexi-grant will transfer over from the previous DSG if you have copied the form. 
 
