@@ -4,9 +4,9 @@ Key Outcomes
 =============
 * Participant recruitment 
 
-*A register of successful applicants who have confirmed their place along with accommodation & dietary requirements
+* A register of successful applicants who have confirmed their place along with accommodation & dietary requirements
 
-*Event logistics communicated to participants
+* Event logistics communicated to participants
 
 All documents referenced below can be found in the participant documents folder
 
