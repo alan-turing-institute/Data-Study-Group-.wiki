@@ -55,3 +55,20 @@ A list of successful applicants will be the outcome of this meeting. If time per
 The target number of successful applicants will depend on the number of challenges and quality of applications, each challenge should have between 7-12 participants. 
 
 Any applicant from industry must be checked by a senior member of the team to identify any conflicts of interest with the challenges, for example a data scientist from Vodaphone or EE would not be suitable to work on a challenge provided by GSMA. If their company looks to be problematic, email  the CO of the challenge that it could be problematic for and see if they mind, due to GDPR only reveal the company the participant will be coming from, do not include their name or job title. 
+
+Notifying Applicants 
+=====================
+Before anything is shared to Participants and COs ensure it is in Pdf format. 
+While flexi-grant can send acceptance/rejection emails, accepted candidates must agree to The Turing’s T&C’s so it is easier to send one email in CRM with a link to confirm attendance and to sign the T&C’s. 
+To send applicant outcomes, 3 lists must be created; rejected, accepted AND those who have been accepted but are coming from industry. 
+
+Industry applicants should receive a slightly different acceptance letter which makes clear that they should take annual leave to attend and represent themselves not their company. A tick box is included on the application form for easy identification.
+
+Once you have rejected, accepted, accepted industry lists plug the necessary information into 3 separate CRM contact upload spread sheets (click dimensions template can be found in participant docs) This is also useful as participants are asked for their mobile numbers in order to confirm attendance. (These are needed so that IT can create personal accounts ahead of the event). 
+
+3 emails must be prepared in CRM to send to each list. 
+
+Clone email templates DSG X YYYY Accept, DSG X YYY INT Accept and DSG X YYYY Reject in CRM edit as required. For the accept email a web form must be linked so that participants digitally sign the terms and conditions and provide a mobile number (so a safe haven account can be created). To make a new web form clone an existing one via clickdimensions web forms, clone DSG mmm yyy confirmation form, to edit click design at the top, edit content AND actions. (A new empty marketing list will need to be created for accepted to land into and a new email confirming confirmation of acceptance.  
+CRM allows you to see who has confirmed attendance, you can download the list of names and send 1 week and 1 day reminders to those yet to confirm. 
+
+At this point, some participants may require a visa letter of invitation, amend the letter with their details. As soon as the deadline passes for confirming attendance fill in the Events List, IT list and Participant Register that should have been created in the initial preparation stage. Enter all details you can (dietary requirements can be found in the flexi grant spread sheet). Once CO have also provided the same information as to who will be attending and mobile numbers, send the ‘Events list’ to events and ‘IT list’ to IT. The Participant Reg is to be used for the DSG team to track all attendee information. 
