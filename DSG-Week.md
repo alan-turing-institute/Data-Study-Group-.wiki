@@ -73,8 +73,7 @@ Tuesday/Wednesday/Thursday Running Order
  
 From Tuesday – Thursday Participants arrive and get on with the challenge. 
 
-Some participants might need to borrow a laptop, IT have a limited number of chrome books that can be borrowed. Make sure to collect them at the end of the day and store in a locker. Be sure that whoever is in first the next morning has a key.
-Tier 3 challenges require participants to use secure devices provided by the institute, collect and store overnight and put out first thing in the morning. 
+Some participants might need to borrow a laptop, occasional those with foreign laptops might need one as their key boards boards don't allow copy and paste in the VM. All participants working on Tier 3 projects will need a manged device i.e a chrome book.  IT have a limited number of chrome books that can be borrowed. Make sure to collect them at the end of the day and store in a locker. Be sure that whoever is in first the next morning has a key.
 
 Replenish snacks (have a separate bag of snacks for those with allergies). 
 
