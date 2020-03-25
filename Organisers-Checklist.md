@@ -55,7 +55,7 @@
 
 * Check people are free for facilitator training **_– 8 weeks_**
 
-Check people are free and willing to do Monday presentations, check if Dan is free to video and help with presentation tech **_– 8 weeks_**
+* Check people are free and willing to do Monday presentations, check if Dan is free to video and help with presentation tech **_– 8 weeks_**
 
 * Ensure all sensitivity assessments completed. **_– 6 weeks_**
 
