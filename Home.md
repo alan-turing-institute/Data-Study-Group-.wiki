@@ -17,7 +17,7 @@ This Wiki is broken down in to the following sections:
 8. PI Selection
 9. PI Preparation 
 9. Challenge Pipeline & Selection 
-10. Challenge Preparation
+10. Challenge Preparation 
 11. Reports 
 
  
