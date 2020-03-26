@@ -13,3 +13,5 @@ Key Outputs
 * Data Transfer
 
 * COs prepared for DSG week
+
+All documents and emails referenced below can be found in the ‘Challenge preparation documents’ folder 
