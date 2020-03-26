@@ -22,7 +22,7 @@ Next check the availability of the CO and PI and send an introductory email sett
  
 Challenge Preparation 
 ======================
-There are a series of challenge deliverables that guide challenge preparation: 
+The PI is responsible for the below: 
 
 | What | When |
 |-------|-------|
