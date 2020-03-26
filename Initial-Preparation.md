@@ -76,3 +76,5 @@ Under ‘finance’ create an accounts spread sheet to record costs. (It might b
 
 Once challenges are confirmed folders should be created under challenges to store any documents, any documentation relating to the challenge save in the pipeline folder should be moved into this. 
 
+In the 'challenges folder' copy the challenge tracking spreadsheet template and update as required: use this to track challenges as they progress by entering information as each element is achieved and record running updates. 
+
