@@ -8,7 +8,7 @@ Key Outcomes
 
 * Event logistics communicated to participants
 
-All documents referenced below can be found in the participant documents folder
+All documents and emails referenced below can be found in the 'participant documents' folder
 
 Opening the call
 =================
