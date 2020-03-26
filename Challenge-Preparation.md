@@ -15,3 +15,26 @@ Key Outputs
 * COs prepared for DSG week
 
 All documents and emails referenced below can be found in the ‘Challenge preparation documents’ folder 
+
+Contracts 
+===========
+One of the first steps when a challenge has been confirmed is to inform a member of partnerships that the organisation is ready to receive the DSG contract. 
+
+The DSG has a template contract in place so it should be a case of ‘signing’ without major retraction or amendment. 
+
+Keeps tabs on progress made as there may be some back and forth of questions and clarification. 
+
+Contracts should ideally be signed as one of the initial actions. 
+
+Be sure to save any signed contract in challenge folders for reference. 
+
+PI/ CO Introduction 
+===================
+Once a suitable PI has been selected, check the availability of both parties and send an introductory email setting up the call/meeting. It is not necessary for a member of the DSG team to be a part of this call.  Share the PI and CO checklists. Optimally all CO’s and PI’s should have the same date deadlines so that everyone can be emailed at once when milestones are approaching. 
+
+Once introduced leave PI and COs to communicate independently. 
+
+Challenge Preparation 
+========================
+Each CO is responsible for the following deliverables:
+
