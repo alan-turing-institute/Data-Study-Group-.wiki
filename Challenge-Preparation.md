@@ -38,3 +38,14 @@ Challenge Preparation
 ========================
 Each CO is responsible for the following deliverables:
 
+| What | When |
+|-------|-------|
+| Sign the collaboration agreement/ contract with the Turing | - 11 weeks | 
+| Confirming the challenge title & short description | - 10 weeks |
+| Support the PI to complete the ethics approval form | - 9 weeks |
+| Join for the sensitivity call and return the data sets form | - 9 weeks |
+| Log into the web app and conduct the sensitivity assessment | - 6 weeks |
+| Transfer data to the Turing | - 6 weeks | 
+| Finalise the challenge long description | - 5 weeks | 
+| Complete and return the attendees form | - 2 weeks | 
+| Prepare the Monday challenge presentations | - 1 week |  
