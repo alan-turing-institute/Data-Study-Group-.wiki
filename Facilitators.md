@@ -10,7 +10,7 @@ Key Outcomes:
 
 •	Introduce PIs to their challenge facilitators
 
-All documents referenced below can be found in the ‘facilitator documents’ folder.
+All documents and emails referenced below can be found in the ‘facilitator documents’ folder.
 
 Each challenge must have a facilitator. The role of the facilitator is to shepherd and support group collaboration during DSG week. For more information on the facilitator role please see the job description and facilitator hand book. 
 
