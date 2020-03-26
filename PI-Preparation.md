@@ -17,7 +17,7 @@ PI Deliverables
 | What | When |
 |-------|-------|
 | Challenge title & short description | - 10 weeks |
-| Submitted ethics form to the Turing Ethics Advisory Group (EAG)| | - 9 weeks |
+| Submitted ethics form to the Turing Ethics Advisory Group (EAG)| - 9 weeks |
 | Join a call explaining the sensitivity assessment | - 9 weeks |
 | Travel to the institute & record the sensitivity assessment in the web app | - 6 weeks |
 | Challenge long description | - 5 weeks |
