@@ -19,6 +19,8 @@ On-boarding
 Once a PI has been selected send them a welcome email and include the PI checklist with updated dates for the event addition. If the PI is external to the Turing, they will need to sign and return the ‘volunteer agreement’. Be sure to amend the dates on this to reflect the upcoming period of engagement. 
 
 Next check the availability of the CO and PI and send an introductory email setting up an initial call/meeting. Be sure to add a bit of flare to this explaining who the CO is and what the PI specializes in that makes then the best fit. 
+
+Once introduced leave PI and COs to communicate independently. 
  
 Challenge Preparation 
 ======================
