@@ -88,7 +88,7 @@ Let participants know that if they have been working in Enigma, they will not be
 
 Facilitators and PIs should be gifted goody bags as a thank you at the Friday presentations. During the week prepare these by buying chocolates and writing cards (get the DSG team to sign).
 
-On Thursday individual secure zoom codes should be distributed to COs so that their team can watch the presentations remotely, co-ordinate this with a technical member of IT/Comms. 
+On Thursday individual secure zoom codes should be distributed to COs so that their team can watch the presentations remotely, co-ordinate this with a technical member of IT/Comms. Each challenge presentation time must correspond with the presentation agenda so that the zoom meetings join for the correct presentation.
 
 On Thursday send an email reminder to all PIs & Cos that they must assess their challenge outputs after the presentations. 
 
