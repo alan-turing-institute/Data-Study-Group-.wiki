@@ -12,7 +12,7 @@ Key Outputs
 
 * Prepare PIs for DSG week 
 
-All documents referenced below can be found in the ‘PI documents’ folder, please see the PI Guide for further information on the PIs role and responsibilities. 
+All documents and emails referenced below can be found in the ‘PI documents’ folder, please see the PI Guide for further information on the PIs role and responsibilities. 
 
 On-boarding
 =============
