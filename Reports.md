@@ -34,7 +34,7 @@ Once the report is finished it must be reviewed by a Turing academic. When a rep
 ‘
 **Volunteer as a Data Study Group (DSG) report reviewer**
 
-**DSG reports are produced by participants and document their work and main findings. Reports are key outcomes of the DSG and provide a tangible output for our organisations and participants, they are published by the Turing and form the basis of any follow up research. **
+**DSG reports are produced by participants and document their work and main findings. Reports are key outcomes of the DSG and provide a tangible output for our organisations and participants, they are published by the Turing and form the basis of any follow up research**
 
 **Before reports can be published, they must be reviewed to ensure they meet acceptable standards for scientific quality. Reviewers will be asked to read the reports making minor edits and to leave comments for more serious issues. It is estimated to take between 1 – 2 hours per report**
 
