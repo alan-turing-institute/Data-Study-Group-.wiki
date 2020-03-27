@@ -24,7 +24,9 @@ Pass the copy on to the comms team and ask for the call to be added in the upcom
 **We are looking for early career researchers interested in acting as a Principal Investigator (PI) at the Turing’s Data Study Groups (DSGs). This opportunity is primarily for early career academics. Applications should be submitted as soon as possible. We are currently looking for a PI for the following challenge:**
 
 **Humanising Autonomy**
+
 **Challenge: Exploring methods of identifying “critical situations” for autonomous vehicles in order to avoid collisions with pedestrians and cyclists**
+
 **Useful Skills: Machine learning, Data Wrangling, Computing skills, Computer vision**
 
 
