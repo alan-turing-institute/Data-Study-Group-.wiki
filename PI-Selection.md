@@ -19,15 +19,17 @@ Circulating the call
 Start by writing copy to advertise the challenge, include the challenge organisation, a few sentences summarising the challenge along with a set of useful PI skills. Consult the DSG academics as to which skills should be listed. 
 Pass the copy on to the comms team and ask for the call to be added in the upcoming Turing bulletin, this circulates every Thursday, Wednesday is usually the cut off for content requests. When PI’s are found contact comms and ask for that call to be removed. The following copy is a good template for the call.. 
 
-' 
-*__Become a Data Study Group Principal Investigator*__
-__We are looking for early career researchers interested in acting as a Principal Investigator (PI) at the Turing’s Data Study Groups (DSGs). This opportunity is primarily for early career academics. Applications should be submitted as soon as possible. We are currently looking for a PI for the following challenge:__
+'
+**Become a Data Study Group Principal Investigator**
+**We are looking for early career researchers interested in acting as a Principal Investigator (PI) at the Turing’s Data Study Groups (DSGs). This opportunity is primarily for early career academics. Applications should be submitted as soon as possible. We are currently looking for a PI for the following challenge:**
 
-___Humanising Autonomy___
+**Humanising Autonomy**
+**Challenge: Exploring methods of identifying “critical situations” for autonomous vehicles in order to avoid collisions with pedestrians and cyclists. **
+'
  
-___Challenge: Exploring methods of identifying “critical situations” for autonomous vehicles in order to avoid collisions with pedestrians and cyclists. ___
- 
-___Useful Skills: Machine learning, Data Wrangling, Computing skills, Computer vision__'
+Useful Skills: Machine learning, Data Wrangling, Computing skills, Computer vision
+
+
 
 
 If the challenge is related to a program, email the Program Manager inquire if they would recommend a PI and a more senior academics to contact who may have suitable students in their network.
