@@ -27,7 +27,7 @@ Pass the copy on to the comms team and ask for the call to be added in the upcom
 
 **Challenge: Exploring methods of identifying “critical situations” for autonomous vehicles in order to avoid collisions with pedestrians and cyclists**
 
-**Useful Skills: Machine learning, Data Wrangling, Computing skills, Computer vision**
+**Useful Skills: Machine learning, Data Wrangling, Computing skills, Computer vision**    '
 
 
 
