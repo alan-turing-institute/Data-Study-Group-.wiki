@@ -90,7 +90,8 @@ Facilitators and PIs should be gifted goody bags as a thank you at the Friday pr
 
 On Thursday individual secure zoom codes should be distributed to COs so that their team can watch the presentations remotely, co-ordinate this with a technical member of IT/Comms. Each challenge presentation time must correspond with the presentation agenda so that the zoom meetings join for the correct presentation.
 
-On Thursday send an email reminder to all PIs & Cos that they must assess their challenge outputs after the presentations. 
+On Thursday send an email reminder to all PIs & Cos that they must assess their challenge outputs after the presentations.
+In preparation for this set up a new work package for each challenge in the web app called ‘Reports and other outputs for report finalisation’. 
 
 Friday Running Order
 =====================
@@ -105,6 +106,6 @@ Invite participants up to present with their devices rather than collating prese
 
 Ensure all facilitator & PI gift bags are prepared with thank you cards, a Turing tote bag, mug and some form of chocolate. 
 
-After lunch, co-ordinate PI and CO sensitivity assessment so that anything low tier can be removed immediately saving time finalising reports and running costs of environments. 
+After lunch, co-ordinate PI and CO sensitivity assessment so that anything low tier can be removed immediately saving time finalising reports and running costs of environments. This time the work package will be titled ‘Reports and other outputs for report finalisation’.
 
 If any SMEs funded by digital catapult or similar require documents signatures, prepare documents and obtain signature to avoid challenge owners having to come back at a later date. 
