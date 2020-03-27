@@ -29,7 +29,7 @@ Check in regularly with the PI and send a 1 week deadline reminder. When the rep
 
 Report Reviews
 =================
-Once the report is finished it must be reviewed by a Turing academic. When a report needs an academic review, raise the issue at the DSG meeting and see if the DSG have capacity. If they don’t they may be able to suggest someone relevant. A call for a reviewer can be put in the bulletin. Emails comms and ask for the following copy to be included. For each report include the organisation name and challenge title. 
+Once the report is finished it must be reviewed by a Turing academic. When a report needs an academic review, raise the issue at the DSG meeting and see if the DSG have capacity. If they don’t they may be able to suggest someone relevant. A call for a reviewer can be put in the bulletin. Emails comms and ask for the following copy to be included. For each report include the organisation name and challenge title, follow the template below: 
 
 ‘
 **Volunteer as a Data Study Group (DSG) report reviewer**
