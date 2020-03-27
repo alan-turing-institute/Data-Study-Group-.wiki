@@ -59,7 +59,7 @@ Once the report has been amended to reflect any biography amendments. Pass the r
 
 Once the report is online email the PI and CO the link to the published document. 
 
-NB: NB: Any challenge funded by ASG should have the following included in the report.
+NB: Any challenge funded by ASG should have the following included in the report.
 ‘This work is supported by Wave 1 of The UKRI Strategic Priorities Fund under the EPSRC Grant EP/T001569/1, particularly the “XXXX” theme within that grant & The Alan Turing Institute’.
 
 
