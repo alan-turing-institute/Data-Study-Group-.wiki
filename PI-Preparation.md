@@ -57,6 +57,6 @@ Finally explain the logistics of the event, expenses and inviting them to facili
 
 Include all PIs when sending out the event attendee joining instructions the Friday before the event.
 
-On the Friday of DSG week ensure that PI and COs are available for half an hour after lunch so that they can record the sensitivity of the DSG outputs, hopefully they can be immediately removed from the safe haven so that the PI can start working on the report. 
+On the Friday of DSG week ensure that PI and COs are available for half an hour after lunch so that they can record the sensitivity of the DSG outputs (work package ‘Reports and other outputs for report finalisation), hopefully they can be immediately removed from the safe haven so that the PI can start working on the report. 
 
 
