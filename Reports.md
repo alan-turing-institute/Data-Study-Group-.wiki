@@ -1,4 +1,4 @@
-**his page explains how to organise DSG report finalisation so that reports can be reviewed, approved and published to the Turing website** 
+**This page explains how to organise DSG report finalisation so that reports can be reviewed, approved and published to the Turing website** 
 
 Key Outputs 
 ============
