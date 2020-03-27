@@ -83,5 +83,5 @@ Send any CO contacts the DSG joining instructions sent to all participants ahead
 
 On the Thursday of DSG week email Cos with the link that they can share with their organisations so that they can watch the Friday presentations remotely.
 
-On the Friday of DSG week ensure that PI and COs are available for half an hour after lunch so that they can record the sensitivity of the DSG outputs, hopefully they can be immediately removed from the safe haven so that the PI can start working on the report. 
+On the Friday of DSG week ensure that PI and COs are available for half an hour after lunch so that they can record the sensitivity of the DSG outputs  (work package ‘Reports and other outputs for report finalisation), hopefully they can be immediately removed from the safe haven so that the PI can start working on the report. 
 
