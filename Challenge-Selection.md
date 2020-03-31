@@ -1,4 +1,4 @@
-**This page explains how to engage with potential COs and how to push suitable challenges through the pipeline **
+**This page explains how to engage with potential COs and how to push suitable challenges through the pipeline**
 
 Key outcomes
 ===============
@@ -6,11 +6,11 @@ Key outcomes
 
 * Process challenge proposal forms bringing them to the DSG teams attention
 
-* Set up initial calls with DSG team 
+* Set up initial calls between COs and the DSG team 
 
-* Set up initial calls with partnerships team
+* Set up initial calls between COs and a member of the partnerships team
 
-* Arrange scientific scopes of challenges 
+* Arrange challenge scientific scopes  
 
 * Confirm / reject challenges as required 
 
