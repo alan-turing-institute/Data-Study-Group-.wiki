@@ -41,4 +41,4 @@ Add anyone who may be interested to PI interest list (pipeline folder ) for futu
 
 If the bulletin call doesn’t attract a suitable PI, have a discussion as a team to brainstorm contacts/ places that could be asked to circulate call or reach potential candidates. 
 
-If the DSG academics think they would make a great PI, invite the candidate to a briefing call to explain the role to introduce the DSG and the PI role. Use the PI briefing slides to guide this meeting. 
+If the DSG academics think they would make a great PI, invite the candidate to a briefing call to explain the role to introduce the DSG and the PI role. Use the DSG PI briefing slides to guide this meeting, be sure to mention/ send them the PI guide! 
