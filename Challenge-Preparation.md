@@ -57,7 +57,7 @@ Email reminders a week ahead of each deadline and another reminder the day befor
 The priority when PI and CO are first connected is to encourage the finalisation of a title and short description. These are used to advertise the DSG to prospective applicants in emails, social media and one the Turing website. 
 Once applications are live, email CO’s with the link and cc in Mary/comms and suggest that they work together on promoting the event. 
 
-Next email COs to prepare for the sensitivity assessment, schedule a call so that the sensitivity assessment can be explained. Set up the meeting to explain the safe haven, sensitivity tiers (and how these effect researchers) and the data transfer. Invite PIs to this meeting but it is not compulsory that they attend. Ahead of this meeting ensure you have the data representatives number and email to set up on the web app. Along with this attach the data set information form to be completed and returned so that the data can also be set up on the web app.
+Next email COs to prepare for the sensitivity assessment, schedule a call so that the sensitivity assessment, safe haven,  tiers (and how these effect researchers) and the data transfer can be explained. use the 'Sensitivity Assessment Brief Slides' to guide this call. Invite PIs to this meeting but it is not compulsory that they attend. Ahead of this meeting ensure you have the data representatives number and email to set up on the web app. Along with this attach the data set information form to be completed and returned so that the data information can be set up on the web app.
 
 Set up each challenge as a project on the web app as well as information from returned data sets forms and CO & PI account information. 
 
